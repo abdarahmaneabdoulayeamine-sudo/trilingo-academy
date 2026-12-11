@@ -64,6 +64,9 @@ footer{padding:28px 0 90px;text-align:center;color:var(--muted);font-size:14px}
 .lang{position:fixed;left:16px;bottom:16px;z-index:30;display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
 .lang button{border:0;background:transparent;padding:9px 13px;border-radius:99px;font-weight:700;font-size:14px;color:var(--navy);cursor:pointer}
 .lang button.on{background:var(--navy);color:#fff}
+.callbox{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:22px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.callbox b{display:block;color:var(--navy)}.callbox span{color:var(--muted);font-size:14px}
+.btn.call{background:var(--blue)}
 .chipsrow{display:flex;flex-wrap:wrap;gap:10px}
 .chipsrow span{background:var(--bg);border:1px solid var(--line);padding:9px 16px;border-radius:99px;font-weight:600;font-size:14px;color:var(--navy)}
 [dir=rtl] nav a{margin-left:0;margin-right:18px}
@@ -97,12 +100,12 @@ footer{padding:28px 0 90px;text-align:center;color:var(--muted);font-size:14px}
   <h2 data-i18n="lh">PDF d’apprentissage : Niveau 1</h2>
   <p class="sub" data-i18n="ls">Chaque PDF suit le même parcours pour débutants : l’alphabet, 27 leçons de vocabulaire et de phrases utiles, la prononciation écrite avec les lettres de votre langue, des exercices et leurs corrigés. Choisissez la version qui correspond à votre langue.</p>
   <div class="grid" id="products">
-<div class="card"><span class="tag">Arabe ↔ Français</span><h3>Arabe pour francophones</h3><p>Vous parlez français et apprenez l’arabe, avec la prononciation en lettres latines.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20le%20PDF%20%3A%20Arabe%20pour%20francophones%20%28Arabe%20%E2%86%94%20Fran%C3%A7ais%29%2C%20Niveau%201." target="_blank" rel="noopener">Commander</a></div>
-<div class="card"><span class="tag">Arabe ↔ Français</span><h3>Français pour arabophones</h3><p>Vous parlez arabe et apprenez le français, avec la prononciation en lettres arabes.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20le%20PDF%20%3A%20Fran%C3%A7ais%20pour%20arabophones%20%28Arabe%20%E2%86%94%20Fran%C3%A7ais%29%2C%20Niveau%201." target="_blank" rel="noopener">Commander</a></div>
-<div class="card"><span class="tag">Arabe ↔ Anglais</span><h3>Arabe pour anglophones</h3><p>Vous parlez anglais et apprenez l’arabe.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20le%20PDF%20%3A%20Arabe%20pour%20anglophones%20%28Arabe%20%E2%86%94%20Anglais%29%2C%20Niveau%201." target="_blank" rel="noopener">Commander</a></div>
-<div class="card"><span class="tag">Arabe ↔ Anglais</span><h3>Anglais pour arabophones</h3><p>Vous parlez arabe et apprenez l’anglais.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20le%20PDF%20%3A%20Anglais%20pour%20arabophones%20%28Arabe%20%E2%86%94%20Anglais%29%2C%20Niveau%201." target="_blank" rel="noopener">Commander</a></div>
-<div class="card"><span class="tag">Français ↔ Anglais</span><h3>Anglais pour francophones</h3><p>Vous parlez français et apprenez l’anglais.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20le%20PDF%20%3A%20Anglais%20pour%20francophones%20%28Fran%C3%A7ais%20%E2%86%94%20Anglais%29%2C%20Niveau%201." target="_blank" rel="noopener">Commander</a></div>
-<div class="card"><span class="tag">Français ↔ Anglais</span><h3>Français pour anglophones</h3><p>Vous parlez anglais et apprenez le français.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20le%20PDF%20%3A%20Fran%C3%A7ais%20pour%20anglophones%20%28Fran%C3%A7ais%20%E2%86%94%20Anglais%29%2C%20Niveau%201." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Arabe ↔ Français</span><h3>Arabe pour francophones</h3><p>Vous parlez français et apprenez l’arabe, avec la prononciation en lettres latines.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Arabe%20pour%20francophones%0AArabe%20%E2%86%94%20Fran%C3%A7ais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Arabe ↔ Français</span><h3>Français pour arabophones</h3><p>Vous parlez arabe et apprenez le français, avec la prononciation en lettres arabes.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Fran%C3%A7ais%20pour%20arabophones%0AArabe%20%E2%86%94%20Fran%C3%A7ais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Arabe ↔ Anglais</span><h3>Arabe pour anglophones</h3><p>Vous parlez anglais et apprenez l’arabe.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Arabe%20pour%20anglophones%0AArabe%20%E2%86%94%20Anglais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Arabe ↔ Anglais</span><h3>Anglais pour arabophones</h3><p>Vous parlez arabe et apprenez l’anglais.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Anglais%20pour%20arabophones%0AArabe%20%E2%86%94%20Anglais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Français ↔ Anglais</span><h3>Anglais pour francophones</h3><p>Vous parlez français et apprenez l’anglais.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Anglais%20pour%20francophones%0AFran%C3%A7ais%20%E2%86%94%20Anglais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Français ↔ Anglais</span><h3>Français pour anglophones</h3><p>Vous parlez anglais et apprenez le français.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Fran%C3%A7ais%20pour%20anglophones%0AFran%C3%A7ais%20%E2%86%94%20Anglais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
 </div>
 </div></section>
 
@@ -133,6 +136,7 @@ footer{padding:28px 0 90px;text-align:center;color:var(--muted);font-size:14px}
     <div class="step"><b data-i18n="s4a">Recevez</b><span data-i18n="s4b">Votre PDF arrive sur WhatsApp après confirmation.</span></div>
   </div>
   <div class="pay"><span>Airtel Money</span><span>Moov Money</span><span data-i18n="pay3">Autres moyens : contactez-nous sur WhatsApp</span></div>
+  <div class="callbox"><div><b data-i18n="callH">Appel direct</b><span data-i18n="callP">Une question avant de commander ? Appelez-nous.</span></div><a class="btn call" href="tel:+23566074626" data-i18n="callB">📞 Appeler le 66 07 46 26</a></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -147,13 +151,345 @@ footer{padding:28px 0 90px;text-align:center;color:var(--muted);font-size:14px}
 
 <section style="padding-top:0"><div class="wrap"><div class="cta">
   <h2 data-i18n="gh">Prêt à commencer ?</h2><p data-i18n="gp">Écrivez-nous sur WhatsApp, nous répondons rapidement.</p>
-  <a class="btn" id="cta" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%20%21" target="_blank" rel="noopener" data-i18n="gb">Écrire sur WhatsApp</a>
+  <a class="btn" id="cta" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%20%21" target="_blank" rel="noopener" data-i18n="gb">Écrire sur WhatsApp</a><a class="btn ghost" href="tel:+23566074626" data-i18n="callB">📞 Appeler le 66 07 46 26</a>
 </div></div></section>
 </main>
 
 <footer><div class="wrap" data-i18n="foot">© Trilingo Academy · N’Djamena, Tchad</div></footer>
 <div class="lang" id="lang"><button data-l="fr" class="on">FR</button><button data-l="en">EN</button><button data-l="ar">عربي</button></div>
 <a class="wa" id="float" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%20%21" target="_blank" rel="noopener">💬 WhatsApp</a>
-<script src="script.js"></script>
+<script>
+var WHATSAPP = "23593278057";
+var PRICE_FCFA = "1 500 FCFA";
+var CALL = "66074626";
+var T = {
+fr:{title:"Trilingo Academy | Apprendre l’arabe, le français et l’anglais",
+ n1:"Les PDF",n3:"Commander",n4:"Questions",
+ h1:"Apprenez l’arabe, le français et l’anglais",
+ hp:"Des PDF pour débutants, étape par étape : alphabet, 27 leçons, prononciation écrite avec les lettres de votre langue, exercices et corrigés.",
+ hb1:"Voir les PDF",hb2:"Comment commander",
+ t1a:"📘 27 leçons par PDF",t1b:"280 mots et phrases, alphabet, exercices corrigés",
+ t2a:"🗣️ Prononciation incluse",t2b:"Écrite avec les lettres de votre langue",
+ t3a:"📱 Paiement mobile money",t3b:"Airtel Money, Moov Money et autres moyens",
+ lh:"PDF d’apprentissage : Niveau 1",
+ ls:"Chaque PDF suit le même parcours pour débutants : l’alphabet, 27 leçons de vocabulaire et de phrases utiles, la prononciation écrite avec les lettres de votre langue, des exercices et leurs corrigés. Choisissez la version qui correspond à votre langue.",
+ gh2:"Au programme de chaque PDF",gs2:"27 leçons, de l’alphabet jusqu’aux phrases de la vie quotidienne.",
+ ph:"Un aperçu du contenu",ps:"Les mots sont présentés avec leur prononciation, pour apprendre sans professeur.",
+ ch:"Comment commander",cs:"Simple, rapide, sans compte à créer.",
+ s1a:"Choisissez",s1b:"Votre PDF dans la liste, puis appuyez sur Commander.",
+ s2a:"Écrivez-nous",s2b:"WhatsApp s’ouvre avec votre message déjà prêt.",
+ s3a:"Payez",s3b:"Nous vous donnons le numéro de paiement et le montant.",
+ s4a:"Recevez",s4b:"Votre PDF arrive sur WhatsApp après confirmation.",
+ pay3:"Autres moyens : contactez-nous sur WhatsApp",
+ fh:"Questions fréquentes",
+ q1:"Comment je reçois mon PDF ?",a1:"Directement sur WhatsApp, après confirmation de votre paiement.",
+ q2:"Quelle version dois-je choisir ?",a2:"Choisissez selon votre langue de départ. Par exemple, si vous parlez français et voulez apprendre l’arabe, prenez « Arabe pour francophones ».",
+ q3:"Comment payer ?",a3:"Par Airtel Money ou Moov Money. Le numéro et le montant vous sont envoyés sur WhatsApp après votre commande. D’autres moyens sont possibles : écrivez-nous.",
+ q4:"Je suis à l’étranger, c’est possible ?",a4:"Oui. Écrivez-nous sur WhatsApp et nous convenons du mode de paiement.",
+ q5:"Est-ce adapté aux débutants ?",a5:"Oui. C’est le Niveau 1 : on commence par l’alphabet et les mots de base, puis on avance leçon après leçon.",
+ q6:"Comment fonctionne la prononciation ?",a6:"Elle est écrite avec les lettres de votre langue, par exemple l’arabe en lettres latines pour un fra30<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trilingo Academy | Apprendre l’arabe, le français et l’anglais</title>
+<meta name="description" content="Trilingo Academy : PDF pour apprendre l’arabe, le français et l’anglais pas à pas, avec prononciation, exercices et corrigés. Commande par WhatsApp.">
+<meta property="og:title" content="Trilingo Academy">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📚%3C/text%3E%3C/svg%3E">
+<style>
+:root{--navy:#0f2742;--navy2:#16365c;--blue:#1e88e5;--red:#e53935;--green:#2e9e4f;--bg:#f5f8fc;--card:#fff;--text:#1b2a41;--muted:#5d6b7c;--line:#e2e8f0;--r:16px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;color:var(--navy)}
+.brand small{font-weight:600;color:var(--blue)}
+nav a{text-decoration:none;color:var(--muted);font-size:14px;margin-left:18px;font-weight:600}
+nav a:hover{color:var(--navy)}
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#1c4a7c);color:#fff;padding:56px 0 64px;text-align:center}
+.hero h1{font-size:clamp(30px,6.5vw,48px);line-height:1.15;margin:14px 0 14px;letter-spacing:-.5px}
+.hero p{max-width:600px;margin:0 auto 26px;color:#cfe0f3;font-size:18px}
+.chips{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{padding:7px 16px;border-radius:99px;font-weight:700;font-size:15px;color:#fff}
+.btn{display:inline-block;padding:14px 26px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;background:var(--green);color:#fff;border:0;cursor:pointer}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.5);margin-left:8px}
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:18px 20px;font-size:14px;color:var(--muted)}
+.trust b{color:var(--navy);display:block}
+section{padding:46px 0}
+h2{font-size:clamp(24px,4.5vw,32px);margin:0 0 8px;color:var(--navy);letter-spacing:-.3px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:0 2px 10px rgba(15,39,66,.04)}
+.card h3{margin:0 0 6px;font-size:18px;color:var(--navy)}
+.card p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:#e8f1fc;color:var(--blue);margin-bottom:10px}
+.price{font-size:22px;font-weight:800;color:var(--navy);margin-bottom:12px}
+.price small{font-size:13px;color:var(--muted);font-weight:500}
+.card .btn{width:100%;text-align:center;padding:12px}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.word{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.word .ar{font-size:26px;font-weight:700;color:var(--navy)}
+.word .fr{color:var(--red);font-weight:600}.word .en{color:var(--blue);font-weight:600}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{position:relative;padding:18px 18px 18px 64px;background:var(--bg);border-radius:var(--r)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step b{display:block;color:var(--navy)}
+.step span{color:var(--muted);font-size:14px}
+.pay{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pay span{background:var(--card);border:1px solid var(--line);padding:8px 16px;border-radius:10px;font-weight:600;font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details p{margin:10px 0 0;color:var(--muted)}
+.cta{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;text-align:center;border-radius:20px;padding:36px 20px}
+.cta h2{color:#fff}.cta p{color:#cfe0f3;margin:0 0 20px}
+footer{padding:28px 0 90px;text-align:center;color:var(--muted);font-size:14px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:99px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.lang{position:fixed;left:16px;bottom:16px;z-index:30;display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.lang button{border:0;background:transparent;padding:9px 13px;border-radius:99px;font-weight:700;font-size:14px;color:var(--navy);cursor:pointer}
+.lang button.on{background:var(--navy);color:#fff}
+.callbox{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:22px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.callbox b{display:block;color:var(--navy)}.callbox span{color:var(--muted);font-size:14px}
+.btn.call{background:var(--blue)}
+.chipsrow{display:flex;flex-wrap:wrap;gap:10px}
+.chipsrow span{background:var(--bg);border:1px solid var(--line);padding:9px 16px;border-radius:99px;font-weight:600;font-size:14px;color:var(--navy)}
+[dir=rtl] nav a{margin-left:0;margin-right:18px}
+[dir=rtl] .btn.ghost{margin-left:0;margin-right:8px}
+[dir=rtl] .step{padding:18px 64px 18px 18px}
+[dir=rtl] .step::before{left:auto;right:16px}
+@media(max-width:560px){nav a:nth-child(n+4){display:none}.btn.ghost,[dir=rtl] .btn.ghost{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="2" width="14" height="11" rx="4" fill="#1e88e5"/><rect x="15" y="2" width="14" height="11" rx="4" fill="#e53935"/><rect x="8" y="15" width="14" height="11" rx="4" fill="#2e9e4f"/></svg>Trilingo <small>Academy</small></a>
+  <nav><a href="#pdf" data-i18n="n1">Les PDF</a><a href="#commande" data-i18n="n3">Commander</a><a href="#faq" data-i18n="n4">Questions</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div class="chips"><span class="chip" style="background:var(--blue)">العربية</span><span class="chip" style="background:var(--red)">Français</span><span class="chip" style="background:var(--green)">English</span></div>
+  <h1 data-i18n="h1">Apprenez l’arabe, le français et l’anglais</h1>
+  <p data-i18n="hp">Des PDF pour débutants, étape par étape : alphabet, 27 leçons, prononciation écrite avec les lettres de votre langue, exercices et corrigés.</p>
+  <a class="btn" href="#pdf" data-i18n="hb1">Voir les PDF</a><a class="btn ghost" href="#commande" data-i18n="hb2">Comment commander</a>
+</div></div>
+
+<div class="trust"><div class="wrap">
+  <div><b data-i18n="t1a">📘 27 leçons par PDF</b><span data-i18n="t1b">280 mots et phrases, alphabet, exercices corrigés</span></div>
+  <div><b data-i18n="t2a">🗣️ Prononciation incluse</b><span data-i18n="t2b">Écrite avec les lettres de votre langue</span></div>
+  <div><b data-i18n="t3a">📱 Paiement mobile money</b><span data-i18n="t3b">Airtel Money, Moov Money et autres moyens</span></div>
+</div></div>
+
+<section id="pdf"><div class="wrap">
+  <h2 data-i18n="lh">PDF d’apprentissage : Niveau 1</h2>
+  <p class="sub" data-i18n="ls">Chaque PDF suit le même parcours pour débutants : l’alphabet, 27 leçons de vocabulaire et de phrases utiles, la prononciation écrite avec les lettres de votre langue, des exercices et leurs corrigés. Choisissez la version qui correspond à votre langue.</p>
+  <div class="grid" id="products">
+<div class="card"><span class="tag">Arabe ↔ Français</span><h3>Arabe pour francophones</h3><p>Vous parlez français et apprenez l’arabe, avec la prononciation en lettres latines.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Arabe%20pour%20francophones%0AArabe%20%E2%86%94%20Fran%C3%A7ais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Arabe ↔ Français</span><h3>Français pour arabophones</h3><p>Vous parlez arabe et apprenez le français, avec la prononciation en lettres arabes.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Fran%C3%A7ais%20pour%20arabophones%0AArabe%20%E2%86%94%20Fran%C3%A7ais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Arabe ↔ Anglais</span><h3>Arabe pour anglophones</h3><p>Vous parlez anglais et apprenez l’arabe.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Arabe%20pour%20anglophones%0AArabe%20%E2%86%94%20Anglais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Arabe ↔ Anglais</span><h3>Anglais pour arabophones</h3><p>Vous parlez arabe et apprenez l’anglais.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Anglais%20pour%20arabophones%0AArabe%20%E2%86%94%20Anglais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Français ↔ Anglais</span><h3>Anglais pour francophones</h3><p>Vous parlez français et apprenez l’anglais.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Anglais%20pour%20francophones%0AFran%C3%A7ais%20%E2%86%94%20Anglais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+<div class="card"><span class="tag">Français ↔ Anglais</span><h3>Français pour anglophones</h3><p>Vous parlez anglais et apprenez le français.</p><p style="font-size:13px">Niveau 1 · 27 leçons · exercices corrigés</p><div class="price">1 500 FCFA <small>(≈ 2,5 $)</small></div><a class="btn" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%2C%20je%20veux%20commander%20ce%20PDF%20%3A%0A%F0%9F%93%98%20Fran%C3%A7ais%20pour%20anglophones%0AFran%C3%A7ais%20%E2%86%94%20Anglais%20%C2%B7%20Niveau%201%0APrix%20%3A%201%20500%20FCFA%0AMerci%20de%20m%E2%80%99envoyer%20le%20num%C3%A9ro%20de%20paiement." target="_blank" rel="noopener">Commander</a></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2 data-i18n="gh2">Au programme de chaque PDF</h2>
+  <p class="sub" data-i18n="gs2">27 leçons, de l’alphabet jusqu’aux phrases de la vie quotidienne.</p>
+  <div class="chipsrow" id="themes"><span>Salutations et phrases utiles</span><span>Nombres</span><span>Couleurs</span><span>Famille</span><span>Animaux</span><span>École</span><span>Le corps</span><span>La maison</span><span>Le marché et l’argent</span><span>Les métiers</span><span>Les mois et les jours</span><span>Verbes courants</span></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-i18n="ph">Un aperçu du contenu</h2>
+  <p class="sub" data-i18n="ps">Les mots sont présentés avec leur prononciation, pour apprendre sans professeur.</p>
+  <div class="words">
+    <div class="word"><div class="ar" dir="rtl" lang="ar">كتاب</div><div class="fr">Livre</div><div class="en">Book</div></div>
+    <div class="word"><div class="ar" dir="rtl" lang="ar">مدرسة</div><div class="fr">École</div><div class="en">School</div></div>
+    <div class="word"><div class="ar" dir="rtl" lang="ar">عائلة</div><div class="fr">Famille</div><div class="en">Family</div></div>
+    <div class="word"><div class="ar" dir="rtl" lang="ar">شكراً</div><div class="fr">Merci</div><div class="en">Thank you</div></div>
+  </div>
+</div></section>
+
+<section id="commande" class="alt"><div class="wrap">
+  <h2 data-i18n="ch">Comment commander</h2>
+  <p class="sub" data-i18n="cs">Simple, rapide, sans compte à créer.</p>
+  <div class="steps">
+    <div class="step"><b data-i18n="s1a">Choisissez</b><span data-i18n="s1b">Votre PDF dans la liste, puis appuyez sur Commander.</span></div>
+    <div class="step"><b data-i18n="s2a">Écrivez-nous</b><span data-i18n="s2b">WhatsApp s’ouvre avec votre message déjà prêt.</span></div>
+    <div class="step"><b data-i18n="s3a">Payez</b><span data-i18n="s3b">Nous vous donnons le numéro de paiement et le montant.</span></div>
+    <div class="step"><b data-i18n="s4a">Recevez</b><span data-i18n="s4b">Votre PDF arrive sur WhatsApp après confirmation.</span></div>
+  </div>
+  <div class="pay"><span>Airtel Money</span><span>Moov Money</span><span data-i18n="pay3">Autres moyens : contactez-nous sur WhatsApp</span></div>
+  <div class="callbox"><div><b data-i18n="callH">Appel direct</b><span data-i18n="callP">Une question avant de commander ? Appelez-nous.</span></div><a class="btn call" href="tel:+23566074626" data-i18n="callB">📞 Appeler le 66 07 46 26</a></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2 data-i18n="fh">Questions fréquentes</h2><p class="sub"></p>
+  <details><summary data-i18n="q1">Comment je reçois mon PDF ?</summary><p data-i18n="a1">Directement sur WhatsApp, après confirmation de votre paiement.</p></details>
+  <details><summary data-i18n="q2">Quelle version dois-je choisir ?</summary><p data-i18n="a2">Choisissez selon votre langue de départ. Par exemple, si vous parlez français et voulez apprendre l’arabe, prenez « Arabe pour francophones ».</p></details>
+  <details><summary data-i18n="q3">Comment payer ?</summary><p data-i18n="a3">Par Airtel Money ou Moov Money. Le numéro et le montant vous sont envoyés sur WhatsApp après votre commande. D’autres moyens sont possibles : écrivez-nous.</p></details>
+  <details><summary data-i18n="q4">Je suis à l’étranger, c’est possible ?</summary><p data-i18n="a4">Oui. Écrivez-nous sur WhatsApp et nous convenons du mode de paiement.</p></details>
+  <details><summary data-i18n="q5">Est-ce adapté aux débutants ?</summary><p data-i18n="a5">Oui. C’est le Niveau 1 : on commence par l’alphabet et les mots de base, puis on avance leçon après leçon.</p></details>
+  <details><summary data-i18n="q6">Comment fonctionne la prononciation ?</summary><p data-i18n="a6">Elle est écrite avec les lettres de votre langue, par exemple l’arabe en lettres latines pour un francophone. Elle reste approximative : écoutez aussi un locuteur natif.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="cta">
+  <h2 data-i18n="gh">Prêt à commencer ?</h2><p data-i18n="gp">Écrivez-nous sur WhatsApp, nous répondons rapidement.</p>
+  <a class="btn" id="cta" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%20%21" target="_blank" rel="noopener" data-i18n="gb">Écrire sur WhatsApp</a><a class="btn ghost" href="tel:+23566074626" data-i18n="callB">📞 Appeler le 66 07 46 26</a>
+</div></div></section>
+</main>
+
+<footer><div class="wrap" data-i18n="foot">© Trilingo Academy · N’Djamena, Tchad</div></footer>
+<div class="lang" id="lang"><button data-l="fr" class="on">FR</button><button data-l="en">EN</button><button data-l="ar">عربي</button></div>
+<a class="wa" id="float" href="https://wa.me/23593278057?text=Bonjour%20Trilingo%20Academy%20%21" target="_blank" rel="noopener">💬 WhatsApp</a>
+<script>
+var WHATSAPP = "23593278057";
+var PRICE_FCFA = "1 500 FCFA";
+var CALL = "66074626";
+var T = {
+fr:{title:"Trilingo Academy | Apprendre l’arabe, le français et l’anglais",
+ n1:"Les PDF",n3:"Commander",n4:"Questions",
+ h1:"Apprenez l’arabe, le français et l’anglais",
+ hp:"Des PDF pour débutants, étape par étape : alphabet, 27 leçons, prononciation écrite avec les lettres de votre langue, exercices et corrigés.",
+ hb1:"Voir les PDF",hb2:"Comment commander",
+ t1a:"📘 27 leçons par PDF",t1b:"280 mots et phrases, alphabet, exercices corrigés",
+ t2a:"🗣️ Prononciation incluse",t2b:"Écrite avec les lettres de votre langue",
+ t3a:"📱 Paiement mobile money",t3b:"Airtel Money, Moov Money et autres moyens",
+ lh:"PDF d’apprentissage : Niveau 1",
+ ls:"Chaque PDF suit le même parcours pour débutants : l’alphabet, 27 leçons de vocabulaire et de phrases utiles, la prononciation écrite avec les lettres de votre langue, des exercices et leurs corrigés. Choisissez la version qui correspond à votre langue.",
+ gh2:"Au programme de chaque PDF",gs2:"27 leçons, de l’alphabet jusqu’aux phrases de la vie quotidienne.",
+ ph:"Un aperçu du contenu",ps:"Les mots sont présentés avec leur prononciation, pour apprendre sans professeur.",
+ ch:"Comment commander",cs:"Simple, rapide, sans compte à créer.",
+ s1a:"Choisissez",s1b:"Votre PDF dans la liste, puis appuyez sur Commander.",
+ s2a:"Écrivez-nous",s2b:"WhatsApp s’ouvre avec votre message déjà prêt.",
+ s3a:"Payez",s3b:"Nous vous donnons le numéro de paiement et le montant.",
+ s4a:"Recevez",s4b:"Votre PDF arrive sur WhatsApp après confirmation.",
+ pay3:"Autres moyens : contactez-nous sur WhatsApp",
+ fh:"Questions fréquentes",
+ q1:"Comment je reçois mon PDF ?",a1:"Directement sur WhatsApp, après confirmation de votre paiement.",
+ q2:"Quelle version dois-je choisir ?",a2:"Choisissez selon votre langue de départ. Par exemple, si vous parlez français et voulez apprendre l’arabe, prenez « Arabe pour francophones ».",
+ q3:"Comment payer ?",a3:"Par Airtel Money ou Moov Money. Le numéro et le montant vous sont envoyés sur WhatsApp après votre commande. D’autres moyens sont possibles : écrivez-nous.",
+ q4:"Je suis à l’étranger, c’est possible ?",a4:"Oui. Écrivez-nous sur WhatsApp et nous convenons du mode de paiement.",
+ q5:"Est-ce adapté aux débutants ?",a5:"Oui. C’est le Niveau 1 : on commence par l’alphabet et les mots de base, puis on avance leçon après leçon.",
+ q6:"Comment fonctionne la prononciation ?",a6:"Elle est écrite avec les lettres de votre langue, par exemple l’arabe en lettres latines pour un francophone. Elle reste approximative : écoutez aussi un locuteur natif.",
+ gh:"Prêt à commencer ?",gp:"Écrivez-nous sur WhatsApp, nous répondons rapidement.",gb:"Écrire sur WhatsApp",
+ foot:"© Trilingo Academy · N’Djamena, Tchad",
+ order:"Commander",usd:"≈ 2,5 $",lv:"Niveau 1 · 27 leçons · exercices corrigés",
+ themes:["Salutations et phrases utiles","Nombres","Couleurs","Famille","Animaux","École","Le corps","La maison","Le marché et l’argent","Les métiers","Les mois et les jours","Verbes courants"],
+ p:[["Arabe pour francophones","Vous parlez français et apprenez l’arabe, avec la prononciation en lettres latines.","Arabe ↔ Français"],["Français pour arabophones","Vous parlez arabe et apprenez le français, avec la prononciation en lettres arabes.","Arabe ↔ Français"],["Arabe pour anglophones","Vous parlez anglais et apprenez l’arabe.","Arabe ↔ Anglais"],["Anglais pour arabophones","Vous parlez arabe et apprenez l’anglais.","Arabe ↔ Anglais"],["Anglais pour francophones","Vous parlez français et apprenez l’anglais.","Français ↔ Anglais"],["Français pour anglophones","Vous parlez anglais et apprenez le français.","Français ↔ Anglais"]],
+ m1:"Bonjour Trilingo Academy, je veux commander ce PDF :",lvl:"Niveau 1",m2:"Prix :",m3:"Merci de m’envoyer le numéro de paiement.",callH:"Appel direct",callP:"Une question avant de commander ? Appelez-nous.",callB:"📞 Appeler le 66 07 46 26",mh:"Bonjour Trilingo Academy !"},
+en:{title:"Trilingo Academy | Learn Arabic, French and English",
+ n1:"The PDFs",n3:"Order",n4:"FAQ",
+ h1:"Learn Arabic, French and English",
+ hp:"Beginner PDFs, step by step: alphabet, 27 lessons, pronunciation written with your own letters, exercises and answer keys.",
+ hb1:"See the PDFs",hb2:"How to order",
+ t1a:"📘 27 lessons per PDF",t1b:"280 words and phrases, alphabet, corrected exercises",
+ t2a:"🗣️ Pronunciation included",t2b:"Written with the letters of your language",
+ t3a:"📱 Mobile money payment",t3b:"Airtel Money, Moov Money and other methods",
+ lh:"Learning PDFs: Level 1",
+ ls:"Every PDF follows the same beginner path: the alphabet, 27 lessons of vocabulary and useful phrases, pronunciation written with the letters of your language, exercises and answer keys. Choose the version that matches your language.",
+ gh2:"What each PDF covers",gs2:"27 lessons, from the alphabet to everyday phrases.",
+ ph:"A preview of the content",ps:"Words come with their pronunciation, so you can learn without a teacher.",
+ ch:"How to order",cs:"Simple, fast, no account needed.",
+ s1a:"Choose",s1b:"Pick your PDF from the list, then tap Order.",
+ s2a:"Write to us",s2b:"WhatsApp opens with your message already written.",
+ s3a:"Pay",s3b:"We give you the payment number and the amount.",
+ s4a:"Receive",s4b:"Your PDF arrives on WhatsApp once payment is confirmed.",
+ pay3:"Other methods: contact us on WhatsApp",
+ fh:"Frequently asked questions",
+ q1:"How do I receive my PDF?",a1:"Directly on WhatsApp, once your payment is confirmed.",
+ q2:"Which version should I choose?",a2:"Choose according to your starting language. For example, if you speak French and want to learn Arabic, take “Arabic for French speakers”.",
+ q3:"How do I pay?",a3:"By Airtel Money or Moov Money. The number and the amount are sent to you on WhatsApp after your order. Other methods are possible: write to us.",
+ q4:"I live abroad, is it possible?",a4:"Yes. Write to us on WhatsApp and we will agree on a payment method.",
+ q5:"Is it suitable for beginners?",a5:"Yes. This is Level 1: we start with the alphabet and basic words, then move forward lesson by lesson.",
+ q6:"How does the pronunciation work?",a6:"It is written with the letters of your own language, for example Arabic in Latin letters for a French speaker. It remains approximate: also listen to a native speaker.",
+ gh:"Ready to start?",gp:"Write to us on WhatsApp, we reply quickly.",gb:"Write on WhatsApp",
+ foot:"© Trilingo Academy · N’Djamena, Chad",
+ order:"Order",usd:"≈ $2.5",lv:"Level 1 · 27 lessons · corrected exercises",
+ themes:["Greetings and useful phrases","Numbers","Colors","Family","Animals","School","The body","The house","Market and money","Jobs","Months and days","Common verbs"],
+ p:[["Arabic for French speakers","You speak French and learn Arabic, with pronunciation in Latin letters.","Arabic ↔ French"],["French for Arabic speakers","You speak Arabic and learn French, with pronunciation in Arabic letters.","Arabic ↔ French"],["Arabic for English speakers","You speak English and learn Arabic.","Arabic ↔ English"],["English for Arabic speakers","You speak Arabic and learn English.","Arabic ↔ English"],["English for French speakers","You speak French and learn English.","French ↔ English"],["French for English speakers","You speak English and learn French.","French ↔ English"]],
+ m1:"Hello Trilingo Academy, I would like to order this PDF:",lvl:"Level 1",m2:"Price:",m3:"Please send me the payment number.",callH:"Call us directly",callP:"A question before ordering? Call us.",callB:"📞 Call 66 07 46 26",mh:"Hello Trilingo Academy!"},
+ar:{title:"Trilingo Academy | تعلّم العربية والفرنسية والإنجليزية",
+ n1:"الملفات",n3:"اطلب",n4:"الأسئلة",
+ h1:"تعلّم العربية والفرنسية والإنجليزية",
+ hp:"ملفات PDF للمبتدئين خطوة بخطوة: الأبجدية، 27 درسًا، نطق مكتوب بحروف لغتك، وتمارين مع الإجابات.",
+ hb1:"اطّلع على الملفات",hb2:"كيف تطلب",
+ t1a:"📘 27 درسًا في كل ملف",t1b:"280 كلمة وجملة، الأبجدية، وتمارين محلولة",
+ t2a:"🗣️ النطق مكتوب",t2b:"بحروف لغتك",
+ t3a:"📱 الدفع عبر الهاتف (Mobile Money)",t3b:"Airtel Money وMoov Money ووسائل أخرى",
+ lh:"ملفات التعلّم: المستوى 1",
+ ls:"يتبع كل ملف المسار نفسه للمبتدئين: الأبجدية، و27 درسًا من المفردات والجمل المفيدة، والنطق مكتوبًا بحروف لغتك، وتمارين مع إجاباتها. اختر النسخة التي تناسب لغتك.",
+ gh2:"محتوى كل ملف",gs2:"27 درسًا، من الأبجدية إلى جمل الحياة اليومية.",
+ ph:"لمحة عن المحتوى",ps:"تُقدَّم الكلمات مع نطقها لتتعلّم دون معلّم.",
+ ch:"كيف تطلب",cs:"بسيط وسريع، دون الحاجة إلى إنشاء حساب.",
+ s1a:"اختر",s1b:"اختر ملف PDF من القائمة ثم اضغط على «اطلب».",
+ s2a:"راسلنا",s2b:"يفتح واتساب مع رسالتك الجاهزة.",
+ s3a:"ادفع",s3b:"نعطيك رقم الدفع والمبلغ.",
+ s4a:"استلم",s4b:"يصلك ملف PDF عبر واتساب بعد تأكيد الدفع.",
+ pay3:"وسائل أخرى: تواصل معنا عبر واتساب",
+ fh:"الأسئلة الشائعة",
+ q1:"كيف أستلم ملف PDF؟",a1:"مباشرة عبر واتساب بعد تأكيد الدفع.",
+ q2:"أي نسخة أختار؟",a2:"اختر حسب لغتك الأم. مثلًا، إذا كنت تتحدث الفرنسية وتريد تعلّم العربية، فاختر «العربية للناطقين بالفرنسية».",
+ q3:"كيف أدفع؟",a3:"عبر Airtel Money أو Moov Money. يُرسَل لك الرقم والمبلغ على واتساب بعد طلبك. وتوجد وسائل أخرى: راسلنا.",
+ q4:"أنا مقيم في الخارج، هل هذا ممكن؟",a4:"نعم. راسلنا على واتساب ونتفق على طريقة الدفع.",
+ q5:"هل هو مناسب للمبتدئين؟",a5:"نعم. هذا هو المستوى 1: نبدأ بالأبجدية والكلمات الأساسية ثم نتقدّم درسًا بعد درس.",
+ q6:"كيف يعمل النطق المكتوب؟",a6:"يُكتب النطق بحروف لغتك، مثلًا العربية بحروف لاتينية لمتحدث الفرنسية. وهو تقريبي، فاستمع أيضًا إلى متحدث أصلي.",
+ gh:"هل أنت مستعد للبدء؟",gp:"راسلنا على واتساب، نردّ بسرعة.",gb:"راسلنا على واتساب",
+ foot:"© Trilingo Academy · نجامينا، تشاد",
+ order:"اطلب",usd:"≈ 2.5 $",lv:"المستوى 1 · 27 درسًا · تمارين محلولة",
+ themes:["التحيات وجمل مفيدة","الأعداد","الألوان","العائلة","الحيوانات","المدرسة","الجسم","البيت","السوق والمال","المهن","الأشهر والأيام","أفعال شائعة"],
+ p:[["العربية للناطقين بالفرنسية","تتحدث الفرنسية وتتعلّم العربية، مع النطق بالحروف اللاتينية.","العربية ↔ الفرنسية"],["الفرنسية للناطقين بالعربية","تتحدث العربية وتتعلّم الفرنسية، مع النطق بالحروف العربية.","العربية ↔ الفرنسية"],["العربية للناطقين بالإنجليزية","تتحدث الإنجليزية وتتعلّم العربية.","العربية ↔ الإنجليزية"],["الإنجليزية للناطقين بالعربية","تتحدث العربية وتتعلّم الإنجليزية.","العربية ↔ الإنجليزية"],["الإنجليزية للناطقين بالفرنسية","تتحدث الفرنسية وتتعلّم الإنجليزية.","الفرنسية ↔ الإنجليزية"],["الفرنسية للناطقين بالإنجليزية","تتحدث الإنجليزية وتتعلّم الفرنسية.","الفرنسية ↔ الإنجليزية"]],
+ m1:"مرحبًا Trilingo Academy، أريد طلب هذا الملف:",lvl:"المستوى 1",m2:"السعر:",m3:"من فضلكم أرسلوا لي رقم الدفع.",callH:"اتصل بنا مباشرة",callP:"لديك سؤال قبل الطلب؟ اتصل بنا.",callB:"📞 اتصل على 66 07 46 26",mh:"مرحبًا Trilingo Academy!"}
+};
+var lang = "fr";
+function wa(m){return "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(m);}
+function orderMsg(i){
+  var p=T[lang].p[i],L=T[lang];
+  var lines=[L.m1,"📘 "+p[0],p[2]+" · "+L.lvl,L.m2+" "+PRICE_FCFA];
+  if(lang!=="fr")lines.push("Réf. (FR) : "+T.fr.p[i][0]);
+  lines.push(L.m3);
+  return lines.join("\n");
+}
+function setLink(el,m){el.href=wa(m);el.target="_blank";el.rel="noopener";}
+function renderProducts(){
+  var box=document.getElementById("products");box.innerHTML="";
+  T[lang].p.forEach(function(p,i){
+    var d=document.createElement("div");d.className="card";
+    d.innerHTML='<span class="tag">'+p[2]+'</span><h3>'+p[0]+'</h3><p>'+p[1]+'</p><p style="font-size:13px">'+T[lang].lv+'</p><div class="price">'+PRICE_FCFA+' <small>('+T[lang].usd+')</small></div>';
+    var a=document.createElement("a");a.className="btn";a.textContent=T[lang].order;
+    setLink(a,orderMsg(i));d.appendChild(a);box.appendChild(d);
+  });
+}
+function renderThemes(){
+  var box=document.getElementById("themes");box.innerHTML="";
+  T[lang].themes.forEach(function(t){var s=document.createElement("span");s.textContent=t;box.appendChild(s);});
+}
+function applyLang(l){
+  lang=l;
+  var h=document.documentElement;h.lang=l;h.dir=(l==="ar")?"rtl":"ltr";
+  document.title=T[l].title;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"),function(el){el.textContent=T[l][el.getAttribute("data-i18n")];});
+  renderProducts();renderThemes();
+  Array.prototype.forEach.call(document.querySelectorAll("#lang button"),function(b){b.className=(b.getAttribute("data-l")===l)?"on":"";});
+  setLink(document.getElementById("cta"),T[l].mh);
+  setLink(document.getElementById("float"),T[l].mh);
+}
+function chooseLang(){
+  try{var s=localStorage.getItem("trilingo_lang");if(s&&T[s])return s;}catch(e){}
+  var n=((navigator.languages&&navigator.languages[0])||navigator.language||"fr").toLowerCase();
+  if(n.indexOf("ar")===0)return "ar";
+  if(n.indexOf("en")===0)return "en";
+  return "fr";
+}
+Array.prototype.forEach.call(document.querySelectorAll("#lang button"),function(b){
+  b.onclick=function(){var l=b.getAttribute("data-l");try{localStorage.setItem("trilingo_lang",l);}catch(e){}applyLang(l);};
+});
+applyLang(chooseLang());
+</script>
 </body>
-  </html>
+</html>
