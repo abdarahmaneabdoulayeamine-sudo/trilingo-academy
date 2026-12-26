@@ -122,6 +122,17 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #f5a
 .hero .chips{justify-content:center}
 .hero p{margin:0 auto 24px}
 @media(max-width:700px){.hero{padding:0 0 32px}.hero-layout{padding-top:24px}.hero .chips{justify-content:center}}
+
+#quiz .quiz-count,#quiz .quiz-prompt,#quiz .quiz-word,#quiz .quiz-hint{display:block}
+#quiz .quiz-count{font-size:.85rem;margin-bottom:10px;color:#385675}
+#quiz .quiz-prompt{font-size:1.15rem;font-weight:700}
+#quiz .quiz-word{font-size:1.9rem;margin:14px 0;text-align:center}
+#quiz .quiz-hint{font-size:.9rem;font-weight:400;margin-bottom:14px}
+#quiz .quiz-option:disabled{opacity:1}
+#quiz .quiz-option.quiz-correct{background:#14733b;border-color:#14733b;color:#fff}
+#quiz .quiz-option.quiz-wrong{background:#b42318;border-color:#b42318;color:#fff}
+#quiz .quiz-correct-text{color:#14733b;font-weight:700}
+#quiz .quiz-wrong-text{color:#a51d15;font-weight:700}
 </style>
 </head>
 <body>
@@ -418,10 +429,31 @@ var offers=[{n:2,price:2500,save:500},{n:3,price:3500,save:1000},{n:6,price:7000
 var ui={fr:{title:"Packs promotionnels",intro:"Choisissez plusieurs PDF et économisez. Sélectionnez vos formations directement sur WhatsApp.",pdf:"PDF au choix",normal:"Prix normal",save:"Réduction",promo:"Prix promotionnel",order:"Commander le pack",msg:"Bonjour Trilingo Academy, je souhaite commander le pack",choose:"Je souhaite choisir les formations suivantes :",qt:"Mini-quiz de vocabulaire",qi:"Testez vos connaissances. Ce quiz ne détermine pas votre niveau officiel.",next:"Question suivante",restart:"Recommencer",score:"Votre résultat",correct:"Bonne réponse !",wrong:"Réponse attendue :"},en:{title:"Special bundles",intro:"Choose several PDFs and save. Tell us your choices on WhatsApp.",pdf:"PDFs of your choice",normal:"Regular price",save:"Discount",promo:"Promotional price",order:"Order bundle",msg:"Hello Trilingo Academy, I would like to order the bundle",choose:"My PDF choices:",qt:"Vocabulary quiz",qi:"Test your knowledge. This is not an official placement test.",next:"Next question",restart:"Restart",score:"Your score",correct:"Correct!",wrong:"Correct answer:"},ar:{title:"الباقات الترويجية",intro:"اختر عدة ملفات ووفر المال. حدد اختياراتك عبر واتساب.",pdf:"ملفات من اختيارك",normal:"السعر العادي",save:"الخصم",promo:"السعر الترويجي",order:"اطلب الباقة",msg:"مرحبًا Trilingo Academy، أود طلب الباقة",choose:"الملفات المطلوبة:",qt:"اختبار المفردات",qi:"اختبر معلوماتك. هذا ليس اختبار تحديد مستوى رسمي.",next:"السؤال التالي",restart:"إعادة",score:"نتيجتك",correct:"إجابة صحيحة!",wrong:"الإجابة الصحيحة:"}};
 function money(n){return n.toLocaleString('fr-FR')+' FCFA';}
 function renderPacks(){var u=ui[lang],box=document.getElementById('pack-list');document.getElementById('packs-title').textContent=u.title;document.getElementById('packs-intro').textContent=u.intro;box.innerHTML='';offers.forEach(function(o){var d=document.createElement('div');d.className='helper';d.innerHTML='<h3></h3><p></p><strong></strong><p></p><a class="btn"></a>';d.children[0].textContent=o.n+' '+u.pdf;d.children[1].textContent=u.normal+' : '+money(o.n*1500);d.children[2].className='promo-price';d.children[2].textContent=u.promo+' : '+money(o.price);d.children[3].textContent=u.save+' : '+money(o.save);var a=d.children[4];a.textContent=u.order;setLink(a,[u.msg+' '+o.n+' PDF',u.choose,u.save+' : '+money(o.save),money(o.price)].join('\n'));box.appendChild(d);});}
-var questions=[{w:'كتاب',a:'Livre',en:'Book',ar:'كتاب',opts:['Livre','École','Famille']},{w:'مدرسة',a:'École',en:'School',ar:'مدرسة',opts:['Maison','École','Livre']},{w:'شكراً',a:'Merci',en:'Thank you',ar:'شكراً',opts:['Bonjour','Famille','Merci']}];
-var qi=0,score=0,answered=false;
-function renderQuiz(){var u=ui[lang];document.getElementById('quiz-title').textContent=u.qt;document.getElementById('quiz-intro').textContent=u.qi;var q=questions[qi],options=document.getElementById('quiz-options'),next=document.getElementById('quiz-next');document.getElementById('quiz-question').textContent=q.w;options.innerHTML='';q.opts.forEach(function(o){var b=document.createElement('button');b.type='button';b.className='btn ghost';b.textContent=o;b.onclick=function(){if(answered)return;answered=true;var correct=o===q.a;if(correct)score++;options.querySelectorAll('button').forEach(function(b){b.disabled=true;});document.getElementById('quiz-feedback').textContent=correct?u.correct:u.wrong+' '+q.a;next.hidden=false;if(qi===questions.length-1){document.getElementById('quiz-result').textContent=u.score+' : '+score+'/'+questions.length;}};options.appendChild(b);});document.getElementById('quiz-feedback').textContent='';document.getElementById('quiz-result').textContent=qi===questions.length-1&&answered?u.score+' : '+score+'/'+questions.length:'';next.textContent=qi===questions.length-1?u.restart:u.next;next.hidden=!answered;}
-function advanceQuiz(){if(qi===questions.length-1){qi=0;score=0;answered=false;}else{qi++;answered=false;}renderQuiz();}
+var questions=[
+ {w:'مدرسة',opts:['Maison','École','Livre'],a:1,en:'School',ar:'مدرسة',arWord:'École',arOpts:['بيت','مدرسة','كتاب']},
+ {w:'كتاب',opts:['Livre','École','Famille'],a:0,en:'Book',ar:'كتاب',arWord:'Livre',arOpts:['كتاب','مدرسة','عائلة']},
+ {w:'شكراً',opts:['Bonjour','Famille','Merci'],a:2,en:'Thank you',ar:'شكراً',arWord:'Merci',arOpts:['مرحباً','عائلة','شكراً']},
+ {w:'عائلة',opts:['École','Famille','Merci'],a:1,en:'Family',ar:'عائلة',arWord:'Famille',arOpts:['مدرسة','عائلة','شكراً']}
+];
+var quizText={fr:{prompt:'Que signifie le mot arabe suivant ?',hint:'Choisissez la bonne réponse.',end:'Quiz terminé !',wrong:'Ce n’est pas la bonne réponse. Bonne réponse : '},en:{prompt:'What does the following Arabic word mean?',hint:'Choose the correct answer.',end:'Quiz complete!',wrong:'Not quite. Correct answer: '},ar:{prompt:'ما ترجمة الكلمة الفرنسية التالية إلى العربية؟',hint:'اختر الإجابة الصحيحة.',end:'اكتمل الاختبار!',wrong:'ليست الإجابة الصحيحة. الإجابة الصحيحة: '}};
+var qi=0,score=0,selected=-1;
+function renderQuiz(){
+ var u=ui[lang],t=quizText[lang],q=questions[qi],done=qi===questions.length,options=document.getElementById('quiz-options'),next=document.getElementById('quiz-next'),question=document.getElementById('quiz-question'),feedback=document.getElementById('quiz-feedback'),result=document.getElementById('quiz-result');
+ document.getElementById('quiz-title').textContent=u.qt;document.getElementById('quiz-intro').textContent=u.qi;
+ options.replaceChildren();feedback.textContent='';result.textContent='';feedback.className='';
+ if(done){question.textContent=t.end;result.textContent=u.score+' : '+score+'/'+questions.length;next.textContent=u.restart;next.hidden=false;return;}
+ question.replaceChildren();var count=document.createElement('span');count.className='quiz-count';count.textContent=(lang==='fr'?'Question ':lang==='en'?'Question ':'السؤال ')+(qi+1)+'/'+questions.length;
+ var prompt=document.createElement('span');prompt.className='quiz-prompt';prompt.textContent=t.prompt;
+ var word=document.createElement('span');word.className='quiz-word';word.dir=lang==='ar'?'ltr':'rtl';word.textContent=lang==='ar'?q.arWord:q.w;
+ var hint=document.createElement('span');hint.className='quiz-hint';hint.textContent=t.hint;question.append(count,prompt,word,hint);
+ var labels=lang==='ar'?q.arOpts:lang==='en'?q.opts.map(function(o){return {Maison:'House',École:'School',Livre:'Book',Famille:'Family',Merci:'Thank you',Bonjour:'Hello'}[o];}):q.opts;
+ labels.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.className='btn ghost quiz-option';b.textContent=o;b.disabled=selected!==-1;
+ if(selected!==-1){if(i===q.a)b.classList.add('quiz-correct');else if(i===selected)b.classList.add('quiz-wrong');}
+ b.onclick=function(){if(selected!==-1)return;selected=i;if(i===q.a)score++;renderQuiz();};options.appendChild(b);});
+ if(selected!==-1){feedback.textContent=selected===q.a?u.correct:t.wrong+labels[q.a];feedback.className=selected===q.a?'quiz-correct-text':'quiz-wrong-text';}
+ next.textContent=u.next;next.hidden=selected===-1;
+}
+function advanceQuiz(){if(qi===questions.length){qi=0;score=0;selected=-1;}else if(selected!==-1){qi++;selected=-1;}renderQuiz();}
 document.getElementById('quiz-next').onclick=advanceQuiz;
 var first=chooseLang();
 applyLang(first);
